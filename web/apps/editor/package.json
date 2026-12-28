@@ -1,0 +1,37 @@
+{
+  "name": "@bluecafe/editor",
+  "version": "0.2.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@bluecafe/core": "workspace:*",
+    "three": "0.187.0",
+    "@types/three": "^0.187.0",
+    "@bluecafe/renderer": "workspace:*",
+    "react": "^19",
+    "react-dom": "^19",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "vite": "^8",
+    "@vitejs/plugin-react": "^6",
+    "tailwindcss": "^4",
+    "@tailwindcss/vite": "^4",
+    "radix-ui": "^1",
+    "cmdk": "^1",
+    "lucide-react": "^0.577.0",
+    "zustand": "^5",
+    "zundo": "^2",
+    "@react-three/fiber": "^9",
+    "@react-three/drei": "^10",
+    "@tanstack/react-virtual": "^3",
+    "@fontsource-variable/inter": "^5",
+    "clsx": "^2",
+    "tailwind-merge": "^3",
+    "@tauri-apps/api": "^2",
+    "@tauri-apps/plugin-dialog": "^2"
+  }
+}

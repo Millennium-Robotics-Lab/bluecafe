@@ -9,3 +9,5 @@ The included example layout JSON contains authored arrangements and stable furni
 Copyright in original code and documentation remains with the respective contributors. No project-wide source license has been selected. This notice does not grant a software license.
 
 `Assets/BlueCafe/App/Resources/StudioFont.ttf` is Noto Sans Regular. Its SIL Open Font License 1.1 license is included beside the font as `StudioFont-LICENSE.txt`; the release packages include the same license under `licenses/`. Unity dependencies and runtime libraries remain subject to Unity and package-specific terms.
+
+The desktop rewrite uses Inter under the [SIL Open Font License](web/apps/desktop/src-tauri/Inter-OFL.txt). The optional helper depends on third-party software and a locally supplied Unity Player resource. Review the terms for these components before distributing builds.

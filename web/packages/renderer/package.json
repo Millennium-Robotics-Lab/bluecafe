@@ -1,0 +1,17 @@
+{
+  "name": "@bluecafe/renderer",
+  "version": "0.2.0",
+  "type": "module",
+  "private": true,
+  "exports": "./src/index.ts",
+  "dependencies": {
+    "@bluecafe/core": "workspace:*",
+    "three": "0.187.0",
+    "@types/three": "^0.187.0",
+    "three-stdlib": "^2",
+    "postprocessing": "^6",
+    "n8ao": "^1",
+    "earcut": "^3",
+    "@types/earcut": "^3"
+  }
+}

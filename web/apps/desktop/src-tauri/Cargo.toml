@@ -1,0 +1,54 @@
+[package]
+name = "bluecafe-desktop"
+default-run = "bluecafe"
+version = "0.2.0"
+description = "BlueCafe desktop editor"
+edition = "2024"
+rust-version = "1.94"
+publish = false
+
+[lib]
+name = "bluecafe_desktop"
+crate-type = ["rlib"]
+
+[[bin]]
+name = "bluecafe"
+path = "src/main.rs"
+required-features = ["desktop"]
+
+[features]
+downloader = ["desktop"]
+custom-protocol = ["tauri/custom-protocol"]
+default = ["desktop"]
+desktop = ["dep:tauri", "dep:tauri-build", "dep:tauri-plugin-dialog", "dep:tauri-plugin-updater"]
+
+[build-dependencies]
+tauri-build = { version = "2.8", optional = true , features = [] }
+
+[dependencies]
+serde_json = { version = "1", features = ["float_roundtrip"] }
+serde = { version = "1", features = ["derive"] }
+uuid = { version = "1", features = ["v4"] }
+png = "0.18"
+crc32fast = "1"
+base64 = "0.22"
+httparse = "1"
+time = { version = "0.3", features = ["formatting"] }
+tempfile = "3"
+sha2 = "0.10"
+percent-encoding = "2"
+tauri = { version = "2.13", optional = true , features = [] }
+tauri-plugin-dialog = { version = "2.9", optional = true }
+tauri-plugin-updater = { version = "2", optional = true }
+
+[target.'cfg(unix)'.dependencies]
+rustix = { version = "1", features = ["fs"] }
+
+[profile.dev]
+debug = 0
+
+[profile.release]
+strip = true
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Storage_FileSystem", "Win32_Security_Authorization"] }

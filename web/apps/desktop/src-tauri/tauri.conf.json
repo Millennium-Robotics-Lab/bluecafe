@@ -1,0 +1,38 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+  "productName": "BlueCafe",
+  "version": "0.2.0",
+  "identifier": "app.bluecafe.editor",
+  "plugins": { "updater": { "pubkey": "", "requireSignedVersion": true } },
+  "build": {
+    "frontendDist": "../../editor/dist",
+    "devUrl": "http://127.0.0.1:4873",
+    "beforeDevCommand": "pnpm -w editor",
+    "beforeBuildCommand": "pnpm -w build"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "BlueCafe",
+        "width": 1440,
+        "height": 900,
+        "minWidth": 840,
+        "minHeight": 560,
+        "dragDropEnabled": false,
+        "resizable": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; connect-src 'self' ipc: http://ipc.localhost bluecafe-pack: http://bluecafe-pack.localhost; img-src 'self' data: blob: bluecafe-pack: http://bluecafe-pack.localhost; style-src 'self' 'unsafe-inline'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'",
+      "devCsp": "default-src 'self'; connect-src 'self' ipc: http://ipc.localhost bluecafe-pack: http://bluecafe-pack.localhost ws://127.0.0.1:4873; img-src 'self' data: blob: bluecafe-pack: http://bluecafe-pack.localhost; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; worker-src 'self' blob:; object-src 'none'; base-uri 'none'"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "linux": { "rpm": { "release": "5" } },
+    "targets": "all",
+    "resources": ["Inter-OFL.txt"],
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"]
+  }
+}

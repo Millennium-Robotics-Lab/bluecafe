@@ -1,0 +1,11 @@
+{
+  "name": "@bluecafe/pack",
+  "version": "0.2.0",
+  "type": "module",
+  "private": true,
+  "exports": "./src/index.ts",
+  "dependencies": {
+    "@bluecafe/core": "workspace:*",
+    "zod": "^4"
+  }
+}

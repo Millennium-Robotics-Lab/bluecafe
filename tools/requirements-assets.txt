@@ -1,0 +1,4 @@
+UnityPy==1.25.0
+numpy==2.5.3
+requests==2.34.2
+addressablestools==1.1.1

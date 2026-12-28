@@ -1,0 +1,13 @@
+{
+  "name": "@bluecafe/server",
+  "version": "0.2.0",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@bluecafe/core": "workspace:*",
+    "@bluecafe/pack": "workspace:*",
+    "ws": "^8",
+    "@types/ws": "^8",
+    "zod": "^4"
+  }
+}

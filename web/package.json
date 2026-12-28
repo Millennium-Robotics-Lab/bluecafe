@@ -1,0 +1,28 @@
+{
+  "name": "bluecafe-web",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "dev": "concurrently -k -n server,editor \"pnpm server\" \"pnpm editor\"",
+    "server": "tsx apps/server/src/main.ts",
+    "editor": "pnpm --filter @bluecafe/editor dev",
+    "build": "pnpm typecheck && pnpm --filter @bluecafe/editor build",
+    "e2e": "playwright test",
+    "agent": "tsx apps/server/src/cli.ts",
+    "desktop": "pnpm --filter @bluecafe/desktop tauri",
+    "test-server": "pnpm --filter @bluecafe/editor build && concurrently -k \"pnpm server\" \"pnpm --filter @bluecafe/editor exec vite preview\""
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@playwright/test": "^1.60.0",
+    "concurrently": "^9",
+    "tsx": "^4",
+    "typescript": "~5.9.3",
+    "vitest": "^4",
+    "prettier": "^3"
+  }
+}

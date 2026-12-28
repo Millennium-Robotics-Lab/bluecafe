@@ -1,0 +1,1004 @@
+{
+        "version": 2,
+        "name": "Abydos Classroom",
+        "room": {
+            "width": 12.0,
+            "depth": 12.0,
+            "wallHeight": 4.800000190734863,
+            "grid": 0.6000000238418579,
+            "centerX": 0.0,
+            "centerZ": 0.0
+        },
+        "instances": [
+            {
+                "instanceId": "preset11-11105-01",
+                "furnitureId": "11105",
+                "position": {
+                    "x": -2.4000000953674318,
+                    "y": 0.0,
+                    "z": -0.30000025033950808
+                },
+                "quarterTurns": 3,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11204-01",
+                "furnitureId": "11204",
+                "position": {
+                    "x": -2.4000000953674318,
+                    "y": 0.0,
+                    "z": 1.7999999523162842
+                },
+                "quarterTurns": 3,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11205-01",
+                "furnitureId": "11205",
+                "position": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": -0.30000001192092898
+                },
+                "quarterTurns": 3,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11206-01",
+                "furnitureId": "11206",
+                "position": {
+                    "x": -2.4000000953674318,
+                    "y": 0.0,
+                    "z": 3.5999999046325685
+                },
+                "quarterTurns": 3,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11207-01",
+                "furnitureId": "11207",
+                "position": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 3.3000001907348635
+                },
+                "quarterTurns": 3,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11208-01",
+                "furnitureId": "11208",
+                "position": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 1.7999999523162842
+                },
+                "quarterTurns": 3,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11209-01",
+                "furnitureId": "11209",
+                "position": {
+                    "x": 5.400000095367432,
+                    "y": 0.0,
+                    "z": 5.700000286102295
+                },
+                "quarterTurns": 1,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-1101-01",
+                "furnitureId": "1101",
+                "position": {
+                    "x": -1.5,
+                    "y": 0.0,
+                    "z": 5.099999904632568
+                },
+                "quarterTurns": 1,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11303-01",
+                "furnitureId": "11303",
+                "position": {
+                    "x": -1.2000000476837159,
+                    "y": 0.0,
+                    "z": 4.500000476837158
+                },
+                "quarterTurns": 1,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11106-03",
+                "furnitureId": "11106",
+                "position": {
+                    "x": 4.800000190734863,
+                    "y": 0.0,
+                    "z": 4.800000190734863
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-6-01",
+                "furnitureId": "6",
+                "position": {
+                    "x": -1.2000000476837159,
+                    "y": 0.0,
+                    "z": -4.199999809265137
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-1103-01",
+                "furnitureId": "1103",
+                "position": {
+                    "x": -0.9000000953674316,
+                    "y": 0.0,
+                    "z": -4.199999809265137
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-1104-01",
+                "furnitureId": "1104",
+                "position": {
+                    "x": -1.5,
+                    "y": 0.0,
+                    "z": -4.199999809265137
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-1104-02",
+                "furnitureId": "1104",
+                "position": {
+                    "x": -0.2999999523162842,
+                    "y": 0.0,
+                    "z": -4.199999809265137
+                },
+                "quarterTurns": 2,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11216-01",
+                "furnitureId": "11216",
+                "position": {
+                    "x": -3.0,
+                    "y": 0.0,
+                    "z": -4.200000286102295
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11107-01",
+                "furnitureId": "11107",
+                "position": {
+                    "x": -2.384185791015625e-7,
+                    "y": 0.0,
+                    "z": -2.4000000953674318
+                },
+                "quarterTurns": 1,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11107-02",
+                "furnitureId": "11107",
+                "position": {
+                    "x": 3.6000003814697267,
+                    "y": 0.0,
+                    "z": 4.200000762939453
+                },
+                "quarterTurns": 1,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11107-04",
+                "furnitureId": "11107",
+                "position": {
+                    "x": 3.5999999046325685,
+                    "y": 0.0,
+                    "z": -0.6000000238418579
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11107-06",
+                "furnitureId": "11107",
+                "position": {
+                    "x": 3.5999999046325685,
+                    "y": 0.0,
+                    "z": -1.7999999523162842
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11302-01",
+                "furnitureId": "11302",
+                "position": {
+                    "x": 3.5999999046325685,
+                    "y": 0.0,
+                    "z": -3.6000003814697267
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11302-02",
+                "furnitureId": "11302",
+                "position": {
+                    "x": -1.200000286102295,
+                    "y": 0.0,
+                    "z": -2.4000000953674318
+                },
+                "quarterTurns": 1,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11211-04",
+                "furnitureId": "11211",
+                "position": {
+                    "x": 3.9000003337860109,
+                    "y": 0.0,
+                    "z": 4.500000476837158
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11202-01",
+                "furnitureId": "11202",
+                "position": {
+                    "x": -5.700000286102295,
+                    "y": 0.0,
+                    "z": -5.40000057220459
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11300-01",
+                "furnitureId": "11300",
+                "position": {
+                    "x": -5.400000095367432,
+                    "y": 0.0,
+                    "z": 5.700000286102295
+                },
+                "quarterTurns": 1,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11210-01",
+                "furnitureId": "11210",
+                "position": {
+                    "x": -5.700000286102295,
+                    "y": 0.0,
+                    "z": 1.1999999284744263
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11102-04",
+                "furnitureId": "11102",
+                "position": {
+                    "x": -5.400000095367432,
+                    "y": 0.0,
+                    "z": 2.4000000953674318
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11102-05",
+                "furnitureId": "11102",
+                "position": {
+                    "x": -5.400000095367432,
+                    "y": 0.0,
+                    "z": 3.0
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11102-06",
+                "furnitureId": "11102",
+                "position": {
+                    "x": -5.400000095367432,
+                    "y": 0.0,
+                    "z": 3.5999999046325685
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11212-02",
+                "furnitureId": "11212",
+                "position": {
+                    "x": 0.9000000953674316,
+                    "y": 0.0,
+                    "z": 5.700000286102295
+                },
+                "quarterTurns": 1,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11212-03",
+                "furnitureId": "11212",
+                "position": {
+                    "x": 3.6000003814697267,
+                    "y": 0.0,
+                    "z": 3.5999999046325685
+                },
+                "quarterTurns": 1,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11215-01",
+                "furnitureId": "11215",
+                "position": {
+                    "x": -5.700000286102295,
+                    "y": 0.0,
+                    "z": -3.8999998569488527
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11215-02",
+                "furnitureId": "11215",
+                "position": {
+                    "x": 4.199999809265137,
+                    "y": 0.0,
+                    "z": -0.6000000238418579
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11304-01",
+                "furnitureId": "11304",
+                "position": {
+                    "x": 4.199999809265137,
+                    "y": 0.0,
+                    "z": -1.7999999523162842
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11301-01",
+                "furnitureId": "11301",
+                "position": {
+                    "x": 4.199999809265137,
+                    "y": 0.0,
+                    "z": -3.0
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-2101-01",
+                "furnitureId": "2101",
+                "position": {
+                    "x": -0.2999999523162842,
+                    "y": 0.0,
+                    "z": -4.800000190734863
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-2101-02",
+                "furnitureId": "2101",
+                "position": {
+                    "x": 4.199999809265137,
+                    "y": 0.0,
+                    "z": 0.6000000238418579
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-2101-03",
+                "furnitureId": "2101",
+                "position": {
+                    "x": 4.200000286102295,
+                    "y": 0.0,
+                    "z": 3.5999996662139894
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11306-01",
+                "furnitureId": "11306",
+                "position": {
+                    "x": -6.0,
+                    "y": 2.4000000953674318,
+                    "z": -3.5999999046325685
+                },
+                "quarterTurns": 0,
+                "wallId": "left",
+                "wallAlong": 2.4000000953674318,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11306-02",
+                "furnitureId": "11306",
+                "position": {
+                    "x": -6.0,
+                    "y": 2.4000000953674318,
+                    "z": 3.0
+                },
+                "quarterTurns": 0,
+                "wallId": "left",
+                "wallAlong": 9.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-1102-01",
+                "furnitureId": "1102",
+                "position": {
+                    "x": -6.0,
+                    "y": 2.4000000953674318,
+                    "z": -1.799999713897705
+                },
+                "quarterTurns": 0,
+                "wallId": "left",
+                "wallAlong": 4.200000286102295,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-1102-02",
+                "furnitureId": "1102",
+                "position": {
+                    "x": -6.0,
+                    "y": 2.4000000953674318,
+                    "z": 4.800000190734863
+                },
+                "quarterTurns": 0,
+                "wallId": "left",
+                "wallAlong": 10.800000190734864,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11305-01",
+                "furnitureId": "11305",
+                "position": {
+                    "x": -6.0,
+                    "y": 1.8000000715255738,
+                    "z": 1.200000286102295
+                },
+                "quarterTurns": 0,
+                "wallId": "left",
+                "wallAlong": 7.200000286102295,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11108-01",
+                "furnitureId": "11108",
+                "position": {
+                    "x": -4.199999809265137,
+                    "y": 2.4000000953674318,
+                    "z": 6.0
+                },
+                "quarterTurns": 1,
+                "wallId": "back",
+                "wallAlong": 1.8000000715255738,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11108-02",
+                "furnitureId": "11108",
+                "position": {
+                    "x": 3.5999999046325685,
+                    "y": 2.4000000953674318,
+                    "z": 6.0
+                },
+                "quarterTurns": 1,
+                "wallId": "back",
+                "wallAlong": 9.600000381469727,
+                "legacyWallFootprint": true
+            },
+            {
+                "instanceId": "preset11-11100-01",
+                "furnitureId": "11100",
+                "position": {
+                    "x": -1.1999998092651368,
+                    "y": 1.8000000715255738,
+                    "z": 6.0
+                },
+                "quarterTurns": 1,
+                "wallId": "back",
+                "wallAlong": 4.800000190734863,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11200-01",
+                "furnitureId": "11200",
+                "position": {
+                    "x": -3.0,
+                    "y": 1.2000000476837159,
+                    "z": 6.0
+                },
+                "quarterTurns": 1,
+                "wallId": "back",
+                "wallAlong": 3.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11200-02",
+                "furnitureId": "11200",
+                "position": {
+                    "x": 5.40000057220459,
+                    "y": 1.2000000476837159,
+                    "z": 6.0
+                },
+                "quarterTurns": 1,
+                "wallId": "back",
+                "wallAlong": 11.40000057220459,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11201-01",
+                "furnitureId": "11201",
+                "position": {
+                    "x": 0.6000003814697266,
+                    "y": 1.2000000476837159,
+                    "z": 6.0
+                },
+                "quarterTurns": 1,
+                "wallId": "back",
+                "wallAlong": 6.600000381469727,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-4-01",
+                "furnitureId": "4",
+                "position": {
+                    "x": 1.8000001907348633,
+                    "y": 1.2000000476837159,
+                    "z": 6.0
+                },
+                "quarterTurns": 1,
+                "wallId": "back",
+                "wallAlong": 7.800000190734863,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11104-01",
+                "furnitureId": "11104",
+                "position": {
+                    "x": 0.6000003814697266,
+                    "y": 3.6000001430511476,
+                    "z": 6.0
+                },
+                "quarterTurns": 1,
+                "wallId": "back",
+                "wallAlong": 6.600000381469727,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11213-01",
+                "furnitureId": "11213",
+                "position": {
+                    "x": 0.6000003814697266,
+                    "y": 2.4000000953674318,
+                    "z": 6.0
+                },
+                "quarterTurns": 1,
+                "wallId": "back",
+                "wallAlong": 6.600000381469727,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11214-01",
+                "furnitureId": "11214",
+                "position": {
+                    "x": -1.1999998092651368,
+                    "y": 3.0,
+                    "z": 6.0
+                },
+                "quarterTurns": 1,
+                "wallId": "back",
+                "wallAlong": 4.800000190734863,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11109-01",
+                "furnitureId": "11109",
+                "position": {
+                    "x": -6.0,
+                    "y": 2.4000000953674318,
+                    "z": 0.0
+                },
+                "quarterTurns": 0,
+                "wallId": "left",
+                "wallAlong": 6.0,
+                "legacyWallFootprint": true
+            },
+            {
+                "instanceId": "preset11-11109-02",
+                "furnitureId": "11109",
+                "position": {
+                    "x": 3.5999999046325685,
+                    "y": 2.4000000953674318,
+                    "z": 6.0
+                },
+                "quarterTurns": 1,
+                "wallId": "back",
+                "wallAlong": 9.600000381469727,
+                "legacyWallFootprint": true
+            },
+            {
+                "instanceId": "preset11-11217-01",
+                "furnitureId": "11217",
+                "position": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11218-01",
+                "furnitureId": "11218",
+                "position": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "preset11-11219-01",
+                "furnitureId": "11219",
+                "position": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "5e3ee2acccf0413392e4e2117a39cdbe",
+                "furnitureId": "11212",
+                "position": {
+                    "x": -4.5,
+                    "y": 0.0,
+                    "z": 5.700000286102295
+                },
+                "quarterTurns": 1,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "3eadb44815f742aea1255c9962b3bd63",
+                "furnitureId": "11103",
+                "position": {
+                    "x": 1.500000238418579,
+                    "y": 0.0,
+                    "z": 5.700000286102295
+                },
+                "quarterTurns": 1,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "4c19462170e244c18903f078694f3561",
+                "furnitureId": "11103",
+                "position": {
+                    "x": -5.700000286102295,
+                    "y": 0.0,
+                    "z": 0.600000262260437
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "61720ba10f974f1ebfda45ac8079db7a",
+                "furnitureId": "11102",
+                "position": {
+                    "x": 4.200000286102295,
+                    "y": 0.0,
+                    "z": -5.700000286102295
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "e9628300cd8f43d5a032989ad3549176",
+                "furnitureId": "11102",
+                "position": {
+                    "x": 4.5,
+                    "y": 0.0,
+                    "z": 5.700000286102295
+                },
+                "quarterTurns": 1,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "89d990caa6c247c9bd70cec2fef55997",
+                "furnitureId": "11102",
+                "position": {
+                    "x": 4.200000286102295,
+                    "y": 0.0,
+                    "z": -5.100000381469727
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "30b31da2db0a4ab088da3ecd0439fecf",
+                "furnitureId": "11203",
+                "position": {
+                    "x": -5.700000286102295,
+                    "y": 0.0,
+                    "z": -0.8999999761581421
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "6c345b0108ec4e1c9a04178f52dbaec5",
+                "furnitureId": "11101",
+                "position": {
+                    "x": -5.700000762939453,
+                    "y": 0.0,
+                    "z": -2.0999999046325685
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "3174813d148242999c0dba15f10d45ad",
+                "furnitureId": "11101",
+                "position": {
+                    "x": -5.700000762939453,
+                    "y": 0.0,
+                    "z": -1.5000001192092896
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "5558ca0824274396b7e11f3b4cfcd208",
+                "furnitureId": "11211",
+                "position": {
+                    "x": -2.1000001430511476,
+                    "y": 0.0,
+                    "z": -2.4000000953674318
+                },
+                "quarterTurns": 1,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "d462d1dcf631461aaab420f5752e3de0",
+                "furnitureId": "11107",
+                "position": {
+                    "x": 3.9000000953674318,
+                    "y": 0.0,
+                    "z": 5.40000057220459
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "c3b95486008a4e6e8b1f25342c0da5d7",
+                "furnitureId": "11211",
+                "position": {
+                    "x": 3.6000003814697267,
+                    "y": 0.0,
+                    "z": -2.6999998092651369
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "d4ad63384f75434b878407feb221980a",
+                "furnitureId": "11211",
+                "position": {
+                    "x": 3.6000003814697267,
+                    "y": 0.0,
+                    "z": -4.5
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "e2e2b6fe7b894a87be18e9b3d50682c8",
+                "furnitureId": "11107",
+                "position": {
+                    "x": 3.5999999046325685,
+                    "y": 0.0,
+                    "z": -5.400000095367432
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "80e41f73509542ac9a9f1982b3ed1e03",
+                "furnitureId": "11108",
+                "position": {
+                    "x": 1.8000001907348633,
+                    "y": 2.4000000953674318,
+                    "z": 6.0
+                },
+                "quarterTurns": 1,
+                "wallId": "back",
+                "wallAlong": 7.800000190734863,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "207cddbf403745f29c3eb82fc71cd10e",
+                "furnitureId": "11106",
+                "position": {
+                    "x": 4.800000190734863,
+                    "y": 0.0,
+                    "z": -4.800000190734863
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "5f49a71c81ad4d7dbe8bb90f0ee7e032",
+                "furnitureId": "11106",
+                "position": {
+                    "x": 4.800000190734863,
+                    "y": 0.0,
+                    "z": -2.4000000953674318
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "44ea66f61b1b470f89bd8803cab5381d",
+                "furnitureId": "11106",
+                "position": {
+                    "x": 4.800000190734863,
+                    "y": 0.0,
+                    "z": 0.0
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            },
+            {
+                "instanceId": "556259f3d61e403182c4e7424a63f04e",
+                "furnitureId": "11106",
+                "position": {
+                    "x": 4.800000190734863,
+                    "y": 0.0,
+                    "z": 2.4000000953674318
+                },
+                "quarterTurns": 0,
+                "wallId": "",
+                "wallAlong": 0.0,
+                "legacyWallFootprint": false
+            }
+        ],
+        "areas": [],
+        "openings": []
+    }
