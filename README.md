@@ -15,7 +15,7 @@ Keep game content, runtime files and user data outside Git. See the [release che
 
 ### Run
 
-Download a build from [Releases](https://github.com/Millennium-GDD/bluecafe/releases) and extract the archive.
+Download a build from [Releases](https://github.com/Millennium-Robotics-Lab/bluecafe/releases) and extract the archive.
 
 - Linux: run `launch.sh`.
 - Windows: run `BlueCafe.exe`.

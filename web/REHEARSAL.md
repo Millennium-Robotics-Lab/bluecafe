@@ -1,5 +1,20 @@
 # Desktop 0.2.0 Linux rehearsal
 
+## Linux revision 5, 28 December 2026
+
+Unsigned 0.2.0 revision 5 downloader builds on Fedora 44 x64. The release checks below concern the rewrite. Earlier results describe different builds.
+
+- RPM transactions in an isolated root passed installation of revision 4, upgrade to 5, uninstall, reinstall and RPM file verification. The isolated RPM database omitted dependency resolution and plugins. The host provides GTK 3 and WebKitGTK 2.54.3. The host installation stayed on revision 3.
+- The AppImage ran with extract-and-run in Xvfb. It migrated nine cafes from a copied Unity profile. The original settings and nine copied source files kept their checksums. A chair placement and save survived restart. The exported layout and fixed-time PNG matched byte for byte. Another launch with loopback only showed the edited cafe.
+- The reinstalled RPM opened the migrated cafe on a private KWin Wayland display with a cold cache. Its WebKit process used the Intel i915 render engine. Walls, floor and furniture showed color.
+- The local suite passed 183 web tests, 15 headless workflows, 33 downloader tests, 36 native tests and Clippy. Three native fixture tests were ignored. The public checkout passed the frontend build and manifest checks, 167 portable web tests, 33 downloader tests and 36 native tests. It skipped 16 private web cases and three native cases.
+- Headless Chromium on Intel Arc Vulkan at 1920 × 1080 measured 60 fps for normal, Abydos and Momo. Warm filter p95 was 33.5 ms and preview p95 was 33.6 ms. SwiftShader measured about 60, 12 and 11 fps respectively. Neither run measures native WebKit frame rates.
+- Remaining checks include native Windows, physical input, desktop GPU timing, system integration on a clean host, production signing, the update feed and distribution review. Keep installers and local evidence out of Git.
+- The extracted RPM completed one uninterrupted Global and JP download from an empty profile and cache. Preview and verification both reported 1,144 items. All 1,096 Global items (1.96.484093) and 48 JP additions (1.76.490871) were usable. The download took about 13 minutes. Files including cache occupied 2,451 MiB against a 2,416 MiB estimate. Allow extra space.
+- After **Use downloaded assets**, the editor opened the verified pack. Momo Friends Cafe opened with five partial animation notices. The notices cover effects on IDs 1301, 1201 and 1303. Placing a chair, saving and reopening the 55-item cafe in a separate network namespace with only loopback succeeded.
+
+## Earlier pack-only builds
+
 27–28 December 2026. Public release remains on hold. The AppImage and RPM are unsigned local test packages. They require a separately supplied prepared pack. No public update service, download-enabled edition or operating system support commitment is part of these builds.
 
 ## Changes for testers
